@@ -57,6 +57,7 @@ You need Git and Node.js 24. There is nothing to install.
 
 6. Run `node scripts/build-index.mjs` and commit your folder with the updated `providers.json`. Do not edit any `.sig.json` file: a maintainer signs after merging.
 7. Open a pull request with the provider template, and paste the output of steps 4 and 5. One provider per pull request.
+8. After it is merged, open a second small pull request in [Dpro-at/Girru](https://github.com/Dpro-at/Girru) that adds one row for your provider to [COMMUNITY.md](https://github.com/Dpro-at/Girru/blob/develop/COMMUNITY.md#add-your-item-to-this-list), against the `develop` branch. Your provider and your GitHub name then appear in Girru's community list.
 
 ## Logo
 
